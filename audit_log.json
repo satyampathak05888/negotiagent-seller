@@ -1,0 +1,167 @@
+[
+  {
+    "session": "bab4d0c1",
+    "round": 0,
+    "buyer_offer": null,
+    "action": "counter",
+    "price": 373.33,
+    "qty": 50,
+    "message": "Welcome! Our price for 50 x Smartphone X is 373.33 per unit.",
+    "rationale": {
+      "phase": "opening",
+      "strategy": "linear"
+    },
+    "bundle": null,
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 1,
+    "buyer_offer": 234.3352144036841,
+    "action": "counter",
+    "price": 363.77,
+    "qty": 50,
+    "message": "We can offer 363.77 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 1,
+      "round_limit": 8,
+      "buyer_offer": 234.34,
+      "floor": 340.0,
+      "p_time": 369.58,
+      "p_eu": 357.95,
+      "est_buyer_budget": 360.05,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 2,
+    "buyer_offer": 253.71589806030065,
+    "action": "counter",
+    "price": 348.87,
+    "qty": 50,
+    "message": "We can offer 348.87 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 2,
+      "round_limit": 8,
+      "buyer_offer": 253.72,
+      "floor": 340.0,
+      "p_time": 354.08,
+      "p_eu": 343.66,
+      "est_buyer_budget": 361.0,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 3,
+    "buyer_offer": 273.0965817169172,
+    "action": "counter",
+    "price": 340.0,
+    "qty": 50,
+    "message": "We can offer 340.00 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 3,
+      "round_limit": 8,
+      "buyer_offer": 273.1,
+      "floor": 340.0,
+      "p_time": 339.18,
+      "p_eu": 340.0,
+      "est_buyer_budget": 360.49,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 4,
+    "buyer_offer": 292.4772653735338,
+    "action": "counter",
+    "price": 340.0,
+    "qty": 50,
+    "message": "We can offer 340.00 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 4,
+      "round_limit": 8,
+      "buyer_offer": 292.48,
+      "floor": 340.0,
+      "p_time": 330.31,
+      "p_eu": 340.0,
+      "est_buyer_budget": 361.39,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 5,
+    "buyer_offer": 311.85794903015034,
+    "action": "counter",
+    "price": 340.0,
+    "qty": 50,
+    "message": "We can offer 340.00 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 5,
+      "round_limit": 8,
+      "buyer_offer": 311.86,
+      "floor": 340.0,
+      "p_time": 330.31,
+      "p_eu": 340.0,
+      "est_buyer_budget": 364.78,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  },
+  {
+    "session": "bab4d0c1",
+    "round": 6,
+    "buyer_offer": 331.2386326867669,
+    "action": "counter",
+    "price": 340.0,
+    "qty": 50,
+    "message": "We can offer 340.00 per unit for 50 units. Or 100 units at 323.20 each.",
+    "rationale": {
+      "t": 6,
+      "round_limit": 8,
+      "buyer_offer": 331.24,
+      "floor": 340.0,
+      "p_time": 330.31,
+      "p_eu": 340.0,
+      "est_buyer_budget": 370.43,
+      "nash_ref_price": 340.0,
+      "strategy": "linear"
+    },
+    "bundle": {
+      "qty": 100,
+      "price": 323.2
+    },
+    "requires_approval": false
+  }
+]
